@@ -1,0 +1,2 @@
+# EFCoreBasicDBOperation
+EFCoreBasicDBOperationPractice
