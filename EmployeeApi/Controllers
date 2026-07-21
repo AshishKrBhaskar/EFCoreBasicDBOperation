@@ -1,0 +1,18 @@
+using Microsoft.AspNetCore.Mvc;
+
+namespace EmployeeApi.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+public class EmployeeController : ControllerBase
+{
+    [HttpGet]
+    public IActionResult Get()
+    {
+        return Ok(new[]
+        {
+            new { Id = 1, Name = "Ashish" },
+            new { Id = 2, Name = "Rahul" }
+        });
+    }
+}
